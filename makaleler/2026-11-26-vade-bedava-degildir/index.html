@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru | Cemil Cömert</title>
+<meta name="description" content="Tedarikçi vadesini 25 günden 60 güne taşırken öğrendiklerim: ek vadenin gerçek maliyeti, bağımlılık matrisi ve bilerek ödenen bedel.">
+<link rel="canonical" href="https://cemilcomert.com/makaleler/2026-11-26-vade-bedava-degildir/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Cemil Cömert">
+<meta property="og:title" content="Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru | Cemil Cömert">
+<meta property="og:description" content="Tedarikçi vadesini 25 günden 60 güne taşırken öğrendiklerim: ek vadenin gerçek maliyeti, bağımlılık matrisi ve bilerek ödenen bedel.">
+<meta property="og:url" content="https://cemilcomert.com/makaleler/2026-11-26-vade-bedava-degildir/">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://cemilcomert.com/makaleler/2026-11-26-vade-bedava-degildir/2026-11-26-vade-bedava-degildir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDF1F6;--paper:#F8FAFC;--ink:#0E1A2B;--muted:#52617A;--line:#C6D0DE;--accent:#0B5FA5;--accent-soft:#DCEAF7;--grid:rgba(14,26,43,.05);
+--display:"Newsreader",Georgia,serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1220;--paper:#0F1A2D;--ink:#E7EEF8;--muted:#97A7BF;--line:#25364F;--accent:#6BB6F2;--accent-soft:#16314E;--grid:rgba(231,238,248,.045);color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px;color:var(--ink);font:400 17px/1.7 var(--body)}
+a{color:var(--accent)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{max-width:1080px;display:flex;align-items:center;gap:20px;height:64px}
+.brand{font-family:var(--mono);font-weight:500;font-size:.85rem;letter-spacing:.08em;text-decoration:none;color:var(--ink)}
+.nav{display:flex;gap:24px;margin-left:auto;font-weight:500}
+.nav a{color:var(--muted);text-decoration:none}.nav a:hover,.nav a[aria-current]{color:var(--ink)}
+.kicker{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:48px 0 12px}
+h1{font:400 clamp(2rem,5.5vw,3.1rem)/1.12 var(--display);letter-spacing:-.01em;margin:0 0 16px}
+h2{font:500 1.6rem/1.25 var(--display);margin:40px 0 10px}
+.lead{color:var(--muted);font-size:1.05rem;margin:0 0 24px}
+.meta{font-family:var(--mono);font-size:.8rem;color:var(--muted);border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:18px;flex-wrap:wrap}
+article img.kapak{width:100%;height:auto;border:1px solid var(--line);margin:28px 0 8px;display:block}
+article blockquote{margin:20px 0;padding:14px 20px;border-left:3px solid var(--accent);background:var(--accent-soft);font-family:var(--mono);font-size:.92rem}
+article blockquote p{margin:0}
+article table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;background:var(--paper)}
+article th,article td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+article th{font-weight:600}
+.liste{list-style:none;padding:0;margin:24px 0 64px}
+.liste li{border-bottom:1px solid var(--line);padding:22px 0}
+.liste a.t{font:400 1.55rem/1.25 var(--display);text-decoration:none;color:var(--ink)}
+.liste a.t:hover{color:var(--accent)}
+.liste p{margin:6px 0 0;color:var(--muted)}
+.liste .d{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.son{margin:48px 0 72px;padding-top:16px;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
+@media (max-width:560px){.nav{gap:14px;font-size:.92rem}}
+</style>
+</head><body>
+<div class="top"><div class="wrap">
+  <a class="brand" href="/">CC</a>
+  <nav class="nav"><a href="/">Ana sayfa</a><a href="/makaleler/" aria-current="page">Makaleler</a><a href="/#contact">İletişim</a></nav>
+</div></div>
+<main class="wrap">
+<div class="kicker">Makale</div>
+<h1>Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru</h1>
+<p class="lead">Tedarikçi vadesini 25 günden 60 güne taşırken öğrendiklerim: ek vadenin gerçek maliyeti, bağımlılık matrisi ve bilerek ödenen bedel.</p>
+<div class="meta"><span>26 Kasım 2026</span><span>İşletme Sermayesi · Hazine · Satınalma · Finans Yönetimi</span><span><a href="https://lnkd.in/p/dj_zRkFh" rel="noopener">LinkedIn'de tartış</a></span></div>
+<article><img class="kapak" src="2026-11-26-vade-bedava-degildir.png" alt="Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru">
+<p>Tedarikçi ödeme vadesini uzatmak, kâğıt üzerinde bir finans kararıdır. Pratikte ise bir ilişki yönetimi işidir. Bir enerji işletmesinde 4 yıl içinde ortalama tedarikçi ödeme vadesini 25 günden 60 güne taşıdım. Bu yazıda o rakamın arkasındaki hesabı, verdiğim kararları ve bilerek ödediğim bedeli anlatıyorum.</p>
+<h2>Rakamın tek başına söylemediği</h2>
+<p>"Ortalama vadeyi 35 gün uzattık" cümlesi yönetim kurulu sunumlarında iyi durur. Ama bu cümle tek başına hiçbir şey söylemez.</p>
+<p>Bir finansçı size gelip "tedarikçi ödemelerini şu kadar gün uzattım" diyorsa, ona şunu söyleyin: <strong>"Bana o tedarikçi grubundaki harcamaların artış oranını da getir."</strong></p>
+<p>Çünkü vadeyi uzatmanın en kolay yolu, fark edilmeden pahalı olanıdır: tedarikçi vadeyi kabul eder, maliyetini sonraki teklifine ekler. Nakit akışı tablosu iyileşir, gelir tablosu sessizce kötüleşir. İkisini aynı sayfada görmeyen bir yönetim, kazandığını sanırken kaybedebilir.</p>
+<h2>Ek vadenin bedeli nasıl hesaplanır</h2>
+<p>Ek vadenin bedeli, tedarikçinin kendi finansman maliyetidir. Tedarikçi o parayı ya bankadan borçlanarak ya da kendi işletme sermayesini bağlayarak finanse eder. Yaklaşık hesap şöyle:</p>
+<blockquote>
+<p>Ek vadenin maliyeti ≈ (Ek gün sayısı / 365) × Tedarikçinin yıllık finansman maliyeti</p>
+</blockquote>
+<p>35 günlük ek vade için birkaç senaryo:</p>
+<table>
+<thead>
+<tr>
+<th>Tedarikçinin yıllık finansman maliyeti</th>
+<th>35 gün ek vadenin fatura tutarına oranı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>%25</td>
+<td>yaklaşık %2,4</td>
+</tr>
+<tr>
+<td>%40</td>
+<td>yaklaşık %3,8</td>
+</tr>
+<tr>
+<td>%50</td>
+<td>yaklaşık %4,8</td>
+</tr>
+</tbody>
+</table>
+<p>Bu tabloyu masaya koymadan yapılan vade pazarlığı iki tarafa da kaybettirir. Tedarikçi bu maliyeti bir şekilde fiyata yansıtır; yansıtmıyorsa bedeli kalite, teslimat süresi ya da servis seviyesiyle ödenir.</p>
+<h2>Vadeyi herkese aynı uygulamadım</h2>
+<p>Tek tip bir "herkese 60 gün" politikası, en kırılgan tedarikçiyi en çok zorlar. Bu yüzden önce ayrıştırdım.</p>
+<p><strong>Kategorize ettim.</strong> Tedarikçileri harcama büyüklüğü, ikame edilebilirlik ve operasyona etkisine göre gruplara ayırdım.</p>
+<p><strong>Orta ve uzun vadeli bir bağımlılık matrisi oluşturdum.</strong> Asıl soru "bugün bu tedarikçiye ne kadar bağımlıyım?" değil, "üç yıl sonra ne kadar bağımlı olacağım?" sorusuydu. Bugün kolayca değiştirilebilen bir tedarikçi, teknik şartname ya da yedek parça uyumu nedeniyle birkaç yıl içinde vazgeçilmez hale gelebilir.</p>
+<p><strong>İki grubu bilinçli olarak dışarıda tuttum:</strong></p>
+<ul>
+<li><strong>Küçük esnaf.</strong> Küçük bir tedarikçinin nakit akışını 35 gün zorlamak, kısa vadede kazanç ama uzun vadede tedarik riski demekti. Bu tedarikçilerin ödeme günlerine dokunmadım.</li>
+<li><strong>Kritik tek kaynak tedarikçiler.</strong> Alternatifi olmayan bir tedarikçiyle vade pazarlığı yapmak, pazarlık gücünü yanlış yerde harcamaktır. Bu ilişkide öncelik tedarik güvenliğiydi.</li>
+</ul>
+<h2>Bilerek ödenen bedel</h2>
+<p>Bunu açıkça söylemek isterim: iletişimde olduğum tedarikçilerin bazılarından daha yüksek fiyatla ürün aldım. Bunu bilerek yaptım.</p>
+<p>Kararı fatura fiyatıyla değil, üç şeyin toplamıyla verdim: vadenin nakit değeri, tedarik güvenliği ve toplam maliyet. Bir kalemde birkaç puan fazla ödemek, bütün portföyde vade yapısını sağlam kurmanın bedeli olabilir. Önemli olan bu bedeli saklamak değil, ölçmek ve raporlamaktır.</p>
+<h2>İçerideki müzakere</h2>
+<p>En zor müzakere aslında tedarikçiyle değil, içerideki operasyon ekibiyle oldu. "Tedarikçiyi kaybederiz" kaygısı gerçekti ve haklıydı.</p>
+<p>Bu kaygıya rakamla değil, bağımlılık matrisiyle cevap verdim. Hangi tedarikçide risk aldığımı, hangisinde almadığımı operasyon ekibiyle birlikte işaretledim. İlk aylarda kritik tedarikçilerin teslimat ve fiyat davranışını yakından izledim. Kaygı somut bir listeye dönüşünce, tartışma da "olur mu olmaz mı" sorusundan "nerede, ne kadar" sorusuna taşındı.</p>
+<h2>Kalıcı hale getirmek</h2>
+<p>Vade, her sözleşmede yeniden pazarlık edilen bir istisna olduğu sürece kalıcı olmaz. Bu yüzden vade şartını ERP (Kurumsal Kaynak Planlaması) içindeki ihale şartnamesine ve sözleşme şablonuna taşıdım. Satınalma ve finans aynı şablonla çalışmaya başladı; vade, kişilerin pazarlık becerisine bağlı olmaktan çıktı.</p>
+<h2>Nasıl raporlanmalı</h2>
+<p>Vade kazancını raporlarken fiyat etkisini aynı tabloda göstermeyi öneririm. Basit bir çerçeve:</p>
+<blockquote>
+<p>Net kazanç ≈ (Ek gün / 365 × Yıllık harcama × Kendi finansman maliyetin) − Vade sonrası fiyat artışının yıllık tutarı</p>
+</blockquote>
+<p>Bu hesap tedarikçi grubu bazında pozitifse vade gerçekten kazançtır. Negatifse, nakit akışını iyileştirmek için gelir tablosundan ödeme yapıyorsunuz demektir.</p>
+<p>Bu vade yapısı, aylık ortalama net nakit fazlasının 1,2 milyon USD'den 13,2 milyon USD'ye çıkmasının parçalarından biriydi.</p>
+<h2>Son söz</h2>
+<p>İşletme sermayesi yönetimi, bilançodaki bir kalemi küçültme işi değildir. Kimin nakdini, hangi bedelle, ne kadar süre kullandığınızı bilmektir.</p>
+<p>Siz işletme sermayesi müzakerelerinde vade kazancını fiyat etkisiyle birlikte mi raporluyorsunuz?</p>
+</article>
+<div class="son">Cemil Cömert · <a href="/makaleler/">Tüm makaleler</a> · <a href="/">cemilcomert.com</a></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru", "datePublished": "2026-11-26", "inLanguage": "tr", "author": {"@type": "Person", "name": "Cemil Cömert", "url": "https://cemilcomert.com/"}}</script>
+</main>
+</body></html>
