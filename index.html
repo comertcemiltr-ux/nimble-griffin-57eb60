@@ -207,7 +207,7 @@ section{padding:44px 0 20px}
 <body>
 <div class="top"><div class="wrap">
   <a class="brand" href="#top" id="brand">CC</a>
-  <nav class="nav" id="nav"><a href="#who">Kimdir</a><a href="#fn">Fonksiyonlar</a><a href="#num">Rakamlar</a><a href="#edu">Eğitim</a><a href="#contact">İletişim</a></nav>
+  <nav class="nav" id="nav"><a href="#who">Kimdir</a><a href="#fn">Fonksiyonlar</a><a href="#num">Rakamlar</a><a href="#edu">Eğitim</a><a href="/makaleler/">Makaleler</a><a href="#contact">İletişim</a></nav>
   <a class="lang" id="lang" href="/en/" aria-label="Language">EN</a>
 </div></div>
 
@@ -317,7 +317,7 @@ const lv = v => v === 'U' ? '<span class="lv u" title="U">U</span>' : v === 'D' 
 function render() {
   const t = T();
   document.documentElement.lang = t.lang;
-  $('#nav').innerHTML = `<a href="#who">${t.navWho}</a><a href="#fn">${t.navFn}</a><a href="#num">${t.navNum}</a><a href="#edu">${t.navEdu}</a><a href="#contact">${t.navContact}</a>`;
+  $('#nav').innerHTML = `<a href="#who">${t.navWho}</a><a href="#fn">${t.navFn}</a><a href="#num">${t.navNum}</a><a href="#edu">${t.navEdu}</a>${lang === 'tr' ? '<a href="/makaleler/">Makaleler</a>' : ''}<a href="#contact">${t.navContact}</a>`;
   $('#lang').textContent = t.switchTo; $('#lang').href = lang === 'tr' ? '/en/' : '/';
   $('#hero').innerHTML = `<div><h1>${esc(t.name)}</h1><div class="dim">${esc(t.tagline)}</div><p>${esc(t.lead)}</p></div><aside class="tcard" id="tcard" aria-roledescription="carousel" aria-label="${esc(t.tT)}"></aside>`;
   renderTest();
