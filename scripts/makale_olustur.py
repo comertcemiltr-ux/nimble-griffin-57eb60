@@ -73,7 +73,8 @@ h1{font:400 clamp(2rem,5.5vw,3.1rem)/1.12 var(--display);letter-spacing:-.01em;m
 h2{font:500 1.6rem/1.25 var(--display);margin:40px 0 10px}
 .lead{color:var(--muted);font-size:1.05rem;margin:0 0 24px}
 .meta{font-family:var(--mono);font-size:.8rem;color:var(--muted);border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:18px;flex-wrap:wrap}
-article img.kapak{width:100%;height:auto;border:1px solid var(--line);margin:28px 0 8px;display:block}
+article img{max-width:100%;height:auto;border:1px solid var(--line);margin:20px 0;display:block}
+article img.kapak{width:100%;margin:28px 0 8px}
 article blockquote{margin:20px 0;padding:14px 20px;border-left:3px solid var(--accent);background:var(--accent-soft);font-family:var(--mono);font-size:.92rem}
 article blockquote p{margin:0}
 article table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;background:var(--paper)}
@@ -86,7 +87,7 @@ article th{font-weight:600}
 .liste p{margin:6px 0 0;color:var(--muted)}
 .liste .d{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
 .son{margin:48px 0 72px;padding-top:16px;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
-@media (max-width:560px){.nav{gap:14px;font-size:.92rem}}
+@media (max-width:560px){.nav{gap:14px;font-size:.92rem}article table{font-size:.86rem}article th,article td{padding:7px 8px}}
 """
 
 
@@ -141,6 +142,9 @@ def main():
             shutil.copy(g, klasor / g.name)
             kapak = f'<img class="kapak" src="{g.name}" alt="{e(m["baslik"])}">'
             og = url + g.name
+        # metin içi görseller: aynı klasördeki dosyalar sayfanın yanına kopyalanır
+        for ad in re.findall(r'<img[^>]*\ssrc="([^"/:]+)"', m["html"]):
+            shutil.copy(KAYNAK / ad, klasor / ad)
         etiket = " · ".join(m.get("etiketler", []))
         li = f'<span><a href="{e(m["linkedin"])}" rel="noopener">LinkedIn\'de tartış</a></span>' if m.get("linkedin") else ""
         ld = '<script type="application/ld+json">' + json.dumps({

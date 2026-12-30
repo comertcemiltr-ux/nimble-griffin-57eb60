@@ -35,7 +35,8 @@ h1{font:400 clamp(2rem,5.5vw,3.1rem)/1.12 var(--display);letter-spacing:-.01em;m
 h2{font:500 1.6rem/1.25 var(--display);margin:40px 0 10px}
 .lead{color:var(--muted);font-size:1.05rem;margin:0 0 24px}
 .meta{font-family:var(--mono);font-size:.8rem;color:var(--muted);border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;display:flex;gap:18px;flex-wrap:wrap}
-article img.kapak{width:100%;height:auto;border:1px solid var(--line);margin:28px 0 8px;display:block}
+article img{max-width:100%;height:auto;border:1px solid var(--line);margin:20px 0;display:block}
+article img.kapak{width:100%;margin:28px 0 8px}
 article blockquote{margin:20px 0;padding:14px 20px;border-left:3px solid var(--accent);background:var(--accent-soft);font-family:var(--mono);font-size:.92rem}
 article blockquote p{margin:0}
 article table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.95rem;background:var(--paper)}
@@ -48,7 +49,7 @@ article th{font-weight:600}
 .liste p{margin:6px 0 0;color:var(--muted)}
 .liste .d{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
 .son{margin:48px 0 72px;padding-top:16px;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
-@media (max-width:560px){.nav{gap:14px;font-size:.92rem}}
+@media (max-width:560px){.nav{gap:14px;font-size:.92rem}article table{font-size:.86rem}article th,article td{padding:7px 8px}}
 </style>
 </head><body>
 <div class="top"><div class="wrap">
@@ -60,6 +61,7 @@ article th{font-weight:600}
 <h1>Finans, veri ve dönüşüm üzerine notlar</h1>
 <p class="lead">Sahada denediğim yöntemler, rakamların arkasındaki kararlar ve bu kararların insan tarafı.</p>
 <ul class="liste">
+<li><div class="d">30 Aralık 2026</div><a class="t" href="/makaleler/2026-12-30-hibrit-stratejik-butce/">Geçen Yıl Artı Yüzde, Bütçe Değildir: Önce Miktar, Sonra Fiyat, En Sonda Tutar. Hibrit (Stratejik) Bütçe Yapın</a><p>Yalnızca geçen yılın muhasebe bakiyesine bakılarak hazırlanan gider bütçesi neden yönetim aracı olamaz? Miktar planı, kaleme özel fiyat eskalasyonu ve anlık sapma analiziyle kurulan hibrit bütçe, sayısal bir örnekle.</p></li>
 <li><div class="d">30 Kasım 2026</div><a class="t" href="/makaleler/2026-11-30-hekim-hakedisi-4a-donemi/">Hekim Hakedişi: 4/a Döneminde Asıl Sorun Bordro Değil, Hâlâ Ölçüm, Güvenilirlik ve Kapasite</a><p>Hekimlerin 4/a kapsamında bordroya geçmesi FAVÖK ve işletme sermayesini zorluyor. Ama asıl kayıp yanlış ölçülen performans ve kullanılmayan fiili kapasitede. Şeffaf, hakediş ağırlıklı bir sistem nasıl kurulur?</p></li>
 <li><div class="d">26 Kasım 2026</div><a class="t" href="/makaleler/2026-11-26-vade-bedava-degildir/">Vade Bedava Değildir: Tedarikçi Ödeme Süresini Uzatırken Sorulması Gereken Soru</a><p>Tedarikçi vadesini 25 günden 60 güne taşırken öğrendiklerim: ek vadenin gerçek maliyeti, bağımlılık matrisi ve bilerek ödenen bedel.</p></li>
 </ul>
